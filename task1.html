@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Layout Design</title>
+<style>
+    body {
+        background-color: #e0e0e0;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        width: 80%;
+        margin: 40px auto;
+        border: 3px solid black;
+        padding: 20px;
+        background-color: #f5f5f5;
+    }
+
+    .box {
+        border: 2px solid black;
+        margin-bottom: 15px;
+    }
+
+    .header {
+        height: 60px;
+        background-color: red;
+    }
+
+    .nav {
+        height: 60px;
+        background-color: #2bb3c0;
+    }
+
+    .content {
+        display: flex;
+        gap: 15px;
+    }
+
+    .left {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .left-top {
+        height: 120px;
+        background-color: #f4b459;
+    }
+
+    .left-bottom {
+        height: 120px;
+        background-color: #f58a4b;
+    }
+
+    .right {
+        flex: 1;
+        background-color: #e85cae;
+    }
+
+    .footer {
+        height: 70px;
+        background-color: gray;
+        margin-top: 15px;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="box header"></div>
+    <div class="box nav"></div>
+
+    <div class="content">
+        <div class="left">
+            <div class="box left-top"></div>
+            <div class="box left-bottom"></div>
+        </div>
+        <div class="box right"></div>
+    </div>
+
+    <div class="box footer"></div>
+</div>
+
+</body>
+</html>
